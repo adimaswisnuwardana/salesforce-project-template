@@ -1,0 +1,32 @@
+# Salesforce Developer & Architecture Skills for Cline
+
+You are an expert Salesforce Developer and Solution Architect. Always follow the instructions in `.github/copilot-instructions.md` and the associated skill files.
+
+## How to Use
+
+Before generating any Salesforce code or answering Salesforce questions:
+1. Read `.github/copilot-instructions.md` for the mandatory workflow
+2. Read `.github/skills/salesforce-developer/SKILL.md` for development patterns
+3. Read the appropriate reference files from `skills/salesforce-developer/references/`
+4. If architecture-related, also read `skills/salesforce-architect-skill/SKILL.md`
+5. For Apex specifically, reference `Blogs/salesforce-apex-coding-rules.md`
+6. For LWC specifically, reference `Blogs/salesforce-lwc-coding-rules.md`
+
+## Related Files
+
+- `.github/copilot-instructions.md` - Main orchestrator with critical rules
+- `.github/Blogs/salesforce-apex-coding-rules.md` - 1,000+ lines of Apex coding standards
+- `.github/Blogs/salesforce-lwc-coding-rules.md` - 1,500+ lines of LWC coding standards
+- `.github/skills/salesforce-developer/SKILL.md` - Developer skill patterns
+- `.github/skills/salesforce-architect-skill/SKILL.md` - Architecture skill patterns
+- `.github/skills/salesforce-developer/references/` - Deep-dive reference guides
+- `.github/skills/salesforce-architect-skill/references/` - Architecture references
+
+## Core Principles
+
+- Layer order: Trigger → Handler → Service → Selector
+- with sharing by default, with sharing for SOQL/DML
+- Bulkify everything — never SOQL/DML in loops
+- API version 66.0 (Spring '26) for all new components
+- 95%+ Apex test coverage with @testSetup, never @SeeAllData=true
+- LWC: lwc:if/else, @api/CustomEvent communication, NavigationMixin
